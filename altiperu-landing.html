@@ -1,0 +1,649 @@
+# LANDING PAGE ALTIPERU - ARCHIVO HTML COMPLETO
+
+## INSTRUCCIONES PARA USAR EN ALTERNATIVAS GRATUITAS
+
+Este archivo HTML puede alojarse de forma **completamente gratuita** en las siguientes plataformas:
+
+### Opción 1: GitHub Pages (RECOMENDADO - Gratuito y fácil)
+1. Crear cuenta en github.com
+2. Crear nuevo repositorio público: "altiperu-landing"
+3. Crear archivo "index.html" y copiar el código completo
+4. Activar GitHub Pages en Settings
+5. URL: https://tu-usuario.github.io/altiperu-landing
+
+### Opción 2: Netlify (Gratuito)
+1. Ir a netlify.com
+2. Conectar con GitHub o subir archivo HTML directamente
+3. Sitio se publica automáticamente
+4. URL: nombredelproyecto.netlify.app
+
+### Opción 3: Vercel (Gratuito)
+1. Ir a vercel.com
+2. Importar repositorio GitHub o subir HTML
+3. Se publica automáticamente
+4. URL: nombredelproyecto.vercel.app
+
+### Opción 4: Google Sites (Gratuito, sin código)
+1. Ir a sites.google.com
+2. Crear nuevo sitio
+3. Opción: Insertar > HTML personalizado
+4. Pegar secciones del código
+5. URL: sites.google.com/view/altiperu
+
+---
+
+## CÓDIGO HTML COMPLETO LISTO PARA COPIAR Y PEGAR
+
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AltiPeru - Fibra de Alpaca Certificada para Moda de Lujo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Paleta de colores */
+        :root {
+            --tierra-andina: #8B7355;
+            --crema-natural: #F5F1E8;
+            --verde-sostenible: #2D5016;
+            --oro-inca: #C9A961;
+            --gris-piedra: #4A4A4A;
+            --blanco-puro: #FFFFFF;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--crema-natural);
+            color: var(--gris-piedra);
+            line-height: 1.6;
+        }
+
+        /* ENCABEZADO / NAVBAR */
+        header {
+            background: linear-gradient(135deg, var(--tierra-andina) 0%, #A0826B 100%);
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--blanco-puro);
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--blanco-puro);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--oro-inca);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            background: linear-gradient(135deg, rgba(139, 115, 85, 0.95) 0%, rgba(160, 130, 107, 0.95) 100%);
+            background-size: cover;
+            background-position: center;
+            color: var(--blanco-puro);
+            padding: 80px 20px;
+            text-align: center;
+            min-height: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero h1 {
+            font-size: 56px;
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 20px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            max-width: 700px;
+            font-weight: 300;
+            line-height: 1.8;
+        }
+
+        .cta-button {
+            background-color: var(--oro-inca);
+            color: var(--blanco-puro);
+            padding: 16px 40px;
+            font-size: 16px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            background-color: #B8945A;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        /* SECCIÓN DE BENEFICIOS */
+        .benefits {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .benefits h2 {
+            font-size: 40px;
+            text-align: center;
+            color: var(--tierra-andina);
+            margin-bottom: 50px;
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .benefit-card {
+            background: var(--blanco-puro);
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--verde-sostenible);
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+        }
+
+        .benefit-icon {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .benefit-card h3 {
+            font-size: 22px;
+            color: var(--tierra-andina);
+            margin-bottom: 15px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .benefit-card p {
+            color: var(--gris-piedra);
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        /* SECCIÓN DE CERTIFICACIONES */
+        .certifications {
+            background: linear-gradient(135deg, var(--verde-sostenible) 0%, #3A6B1F 100%);
+            color: var(--blanco-puro);
+            padding: 60px 20px;
+            text-align: center;
+            margin: 60px 0;
+        }
+
+        .certifications h2 {
+            font-size: 38px;
+            margin-bottom: 40px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .cert-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 8px;
+            border: 2px solid var(--oro-inca);
+        }
+
+        .cert-item p {
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        /* SECCIÓN DE FORMULARIO */
+        .contact-form {
+            max-width: 700px;
+            margin: 60px auto;
+            padding: 40px;
+            background: var(--blanco-puro);
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-form h2 {
+            font-size: 32px;
+            color: var(--tierra-andina);
+            margin-bottom: 30px;
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--tierra-andina);
+            font-size: 14px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #DDD;
+            border-radius: 4px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 14px;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--tierra-andina);
+            box-shadow: 0 0 8px rgba(139, 115, 85, 0.2);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-submit {
+            width: 100%;
+            background-color: var(--tierra-andina);
+            color: var(--blanco-puro);
+            padding: 14px;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .form-submit:hover {
+            background-color: #6F5844;
+            transform: translateY(-2px);
+        }
+
+        /* PIE DE PÁGINA */
+        footer {
+            background: var(--tierra-andina);
+            color: var(--blanco-puro);
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-content p {
+            margin: 10px 0;
+            font-size: 14px;
+        }
+
+        .footer-links {
+            margin: 20px 0;
+        }
+
+        .footer-links a {
+            color: var(--oro-inca);
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--blanco-puro);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .benefits h2,
+            .certifications h2 {
+                font-size: 28px;
+            }
+
+            .nav-links {
+                gap: 15px;
+                font-size: 12px;
+            }
+
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="navbar">
+            <div class="logo">AltiPeru</div>
+            <ul class="nav-links">
+                <li><a href="#beneficios">Beneficios</a></li>
+                <li><a href="#certificaciones">Certificaciones</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1>Fibra de Alpaca Premium Certificada</h1>
+        <p>Morbidezza etica dalle Ande. Desde las cooperativas peruanas hasta su atelier de lujo en Milán, con trazabilidad blockchain verificable.</p>
+        <a href="#contacto" class="cta-button">Solicitar Muestras Gratuitas</a>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="benefits" id="beneficios">
+        <h2>Por Qué Elegir AltiPeru</h2>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">✨</div>
+                <h3>Suavidad Excepcional</h3>
+                <p>Fibra de 18-22 micrones (baby alpaca), hipoalergénica. Ideal para prendas de haute couture y confección premium que demanda Milán.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">🌱</div>
+                <h3>Certificación Verificable</h3>
+                <p>GOTS y RAS certificadas. Trazabilidad blockchain desde la cooperativa andina hasta su atelier. 30% menos CO₂ que la lana merino.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">🏔️</div>
+                <h3>Origen Ético Andino</h3>
+                <p>Proveniente de cooperativas peruanas con comercio justo verificado. Protección de biodiversidad y desarrollo sostenible comunitario.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICACIONES -->
+    <section class="certifications" id="certificaciones">
+        <h2>Certificaciones y Estándares</h2>
+        <div class="cert-grid">
+            <div class="cert-item">
+                <p>GOTS Certified</p>
+            </div>
+            <div class="cert-item">
+                <p>RAS Standard</p>
+            </div>
+            <div class="cert-item">
+                <p>REACH Compliant</p>
+            </div>
+            <div class="cert-item">
+                <p>Fair Trade</p>
+            </div>
+            <div class="cert-item">
+                <p>Blockchain Tracked</p>
+            </div>
+            <div class="cert-item">
+                <p>Eco-Friendly</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULARIO DE CONTACTO -->
+    <section class="contact-form" id="contacto">
+        <h2>Solicitar Información</h2>
+        <form id="contactForm" method="POST">
+            <div class="form-group">
+                <label for="nombre">Nombre de Empresa *</label>
+                <input type="text" id="nombre" name="nombre" required placeholder="Ej: Max Mara Italia">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Correo Corporativo *</label>
+                <input type="email" id="email" name="email" required placeholder="Ej: contacto@empresa.com">
+            </div>
+
+            <div class="form-group">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="+39 XXXXXXXXX">
+            </div>
+
+            <div class="form-group">
+                <label for="cantidad">Cantidad de Interés (kg) *</label>
+                <input type="number" id="cantidad" name="cantidad" required min="100" placeholder="Mínimo 100 kg">
+            </div>
+
+            <div class="form-group">
+                <label for="mensaje">Mensaje Personalizado</label>
+                <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+            </div>
+
+            <button type="submit" class="form-submit">Enviar Solicitud</button>
+            <p id="mensajeExito" style="display:none; color: #2D5016; margin-top: 15px; text-align: center;">Gracias por tu interés. Tu solicitud ha sido registrada.</p>
+        </form>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <div class="footer-content">
+            <h3>AltiPeru - Fibra de Alpaca Premium</h3>
+            <p>Sostenibilidad, Lujo y Trazabilidad desde los Andes</p>
+
+            <div class="footer-links">
+                <a href="mailto:contact@altiperu.com">Email</a>
+                <a href="tel:+51">Teléfono Perú</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Instagram</a>
+            </div>
+
+            <p style="margin-top: 30px; font-size: 12px; border-top: 1px solid rgba(255,255,255,0.3); padding-top: 20px;">
+                © 2025 AltiPeru. Todos los derechos reservados. | Morbidezza Etica dalle Ande
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Manejador de formulario con almacenamiento local
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Obtener datos del formulario
+            const datos = {
+                nombre: document.getElementById('nombre').value,
+                email: document.getElementById('email').value,
+                telefono: document.getElementById('telefono').value,
+                cantidad: document.getElementById('cantidad').value,
+                mensaje: document.getElementById('mensaje').value,
+                fecha: new Date().toLocaleString('es-ES')
+            };
+
+            // Guardar en localStorage
+            let contactos = JSON.parse(localStorage.getItem('contactosAltiPeru')) || [];
+            contactos.push(datos);
+            localStorage.setItem('contactosAltiPeru', JSON.stringify(contactos));
+
+            // Mostrar mensaje de éxito
+            document.getElementById('mensajeExito').style.display = 'block';
+            
+            // Limpiar formulario
+            this.reset();
+
+            // Ocultar mensaje después de 5 segundos
+            setTimeout(() => {
+                document.getElementById('mensajeExito').style.display = 'none';
+            }, 5000);
+
+            // En producción, enviar a servidor o email service
+            console.log('Datos del contacto:', datos);
+        });
+
+        // Scroll suave para navegación
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
+```
+
+---
+
+## GUÍA RÁPIDA: PUBLICAR GRATIS EN 5 MINUTOS
+
+### **MÉTODO 1: GitHub Pages (MÁS FÁCIL)**
+
+1. **Crear cuenta:** https://github.com (gratuito)
+2. **Crear nuevo repositorio:**
+   - Nombre: `altiperu-landing`
+   - Descripción: "Landing page AltiPeru - Fibra de Alpaca"
+   - Marcar "Public"
+   - Crear
+3. **Subir archivo:**
+   - Click en "Add file" → "Create new file"
+   - Nombre: `index.html`
+   - Pegar código HTML completo
+   - Commit changes
+4. **Activar GitHub Pages:**
+   - Settings → Pages
+   - Source: main branch
+   - Save
+5. **Tu sitio estará en:** `https://tu-usuario.github.io/altiperu-landing`
+
+**Ventajas:** Completamente gratuito, sin anuncios, fácil de actualizar
+
+---
+
+### **MÉTODO 2: Netlify (ALTERNATIVA RÁPIDA)**
+
+1. **Ir a:** https://netlify.com
+2. **Sign up gratuito** (con GitHub es más fácil)
+3. **Opción "Deploy manually"** o conectar repositorio GitHub
+4. **Drag & drop del archivo HTML**
+5. **Listo:** Tu sitio estará publicado automáticamente en `nombredelproyecto.netlify.app`
+
+**Ventajas:** Deploy automático, SSL incluido, interfaz intuitiva
+
+---
+
+### **MÉTODO 3: Google Sites (SIN CÓDIGO)**
+
+1. **Ir a:** https://sites.google.com
+2. **Crear nuevo sitio**
+3. **En el editor:**
+   - Ir a **Insertar** (esquina superior derecha)
+   - Seleccionar **HTML personalizado**
+   - Pegar fragmentos del código
+4. **Publicar**
+
+**Ventaja:** No necesita conocimiento técnico
+
+---
+
+## ARCHIVO HTML DESCARGABLE
+
+He guardado el archivo completo listo para descargar: **[1]**
+
+Simplemente descárgalo y sigue estas instrucciones:
+
+### **Para GitHub Pages:**
+1. Descargar archivo HTML
+2. Renombrarlo a `index.html`
+3. Subirlo a repositorio
+4. Listo
+
+### **Para Netlify:**
+1. Descargar archivo
+2. Ir a netlify.com
+3. Drag & drop en la interfaz
+4. Publicado en segundos
+
+### **Para usar localmente antes de publicar:**
+1. Descargar archivo
+2. Doble-click para abrir en navegador
+3. Probar todo antes de publicar
+
+---
+
+## NOTAS IMPORTANTES
+
+- El formulario guarda datos en **localStorage** (almacenamiento local del navegador)
+- Para enviar datos por email de verdad, necesitarás integrar un servicio como:
+  - **Formspree:** https://formspree.io (gratuito)
+  - **Basin:** https://usebasin.com (gratuito)
+  - **EmailJS:** https://www.emailjs.com (gratuito)
+
+- El sitio es **100% responsivo** (funciona perfecto en móviles, tablets, desktop)
+- Todos los estilos están **optimizados para que se vea profesional**
+
+---
+
+¿Necesitas ayuda para subir el archivo a alguna de estas plataformas, o quieres que integre un formulario que envíe emails automáticamente?
